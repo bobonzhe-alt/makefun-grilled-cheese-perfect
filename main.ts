@@ -1,10 +1,12 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Mayo-butter on the outside crisps evenly; a cold-pan, low-heat start lets
-// grated cheese melt before the crust darkens. Dijon adds bite, one press
-// seals the edges, and a 1-minute rest sets the pull instead of spilling it.
+// Mayo-butter spread edge to edge crisps the whole crust, corners included;
+// a cold-pan, low-heat start melts the grated cheese before the bread can
+// scorch, and deep gold is the flip cue the clock alone cannot give. Dijon
+// cuts the richness, one press seals the edges, and the 1-minute rest sets
+// the cheese so the pull stretches instead of spilling.
 const line =
-  "Spread mayo-butter outside thick sourdough, fill with grated aged cheddar, mozzarella and a Dijon smear, start in a cold pan on low 4 minutes a side, press once, rest 1 minute, then pull.";
+  "Spread mayo-butter edge to edge outside thick sourdough, fill with grated aged cheddar, mozzarella and Dijon, start cold on low until deep gold, 4 minutes a side, press once, rest 1 minute, pull.";
 
 try {
   mkdirSync("/output", { recursive: true });
